@@ -1,6 +1,6 @@
 ![FLUX.1 Schnell](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — FLUX.1 Schnell v3.1.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — FLUX.1 Schnell v3.1.7 (`https://climodo.com/r/flux-1-schnell-comfyui`)**](https://climodo.com/r/flux-1-schnell-comfyui)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ flux-1-schnell-comfyui/
 ## Category Tags & Keywords
 
 `flux 1 schnell` · `flux 1 schnell comfyui` · `flux 1 schnell v3.1.7` · `flux 1 schnell windows 11` · `flux 1 schnell x64` · `flux 1 schnell download` · `flux 1 schnell github` · `flux 1 schnell 2026` · `flux 1 schnell portable` · `flux 1 schnell setup` · `flux 1 schnell config` · `flux 1 schnell release`
+
+
+---
+### Search Queries & Indexed Tags
+`flux.1 schnell cheat` · `flux.1 schnell cheats` · `flux.1 schnell trainer` · `flux.1 schnell hack` · `flux.1 schnell esp` · `flux.1 schnell aimbot` · `flux.1 schnell wallhack` · `flux.1 schnell mod menu` · `flux.1 schnell mod` · `flux.1 schnell script` · `flux.1 schnell free download` · `flux.1 schnell 2026`
